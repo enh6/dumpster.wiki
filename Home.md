@@ -1,0 +1,27 @@
+No tmp space for pip install:  `TMPDIR=tmpdir pip install --cache-dir=tmpdir --build tmpdir tensorflow`
+
+MKL setting:
+```
+export OMP_NUM_THREADS=8
+export KMP_BLOCKTIME=1
+export KMP_AFFINITY=granularity=fine,compact,1,0
+```
+
+Douban pypi: `pip config set global.index-url http://pypi.douban.com/simple`
+
+Load dynamic library:
+```
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/home/...
+LD_PRELOAD=/lib64/libtcmalloc.so
+```
+
+CPU usage: `mpstat -P ALL 5 5`
+
+Numa control: `numactl --cpunodebind=0 --membind=0`
+
+Perf:
+```
+perf record --call-graph dwarf
+perf report
+```
+
