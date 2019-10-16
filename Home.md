@@ -16,7 +16,6 @@ LD_PRELOAD=/lib64/libtcmalloc.so
 ```
 
 CPU usage: `mpstat -P ALL 5 5`
-CPU usage: `mpstat -P ALL 5 5`
 
 Numa control: `numactl --cpunodebind=0 --membind=0`
 
