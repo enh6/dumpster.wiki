@@ -1,5 +1,7 @@
 No tmp space for pip install:  `TMPDIR=tmpdir pip install --cache-dir=tmpdir --build tmpdir tensorflow`
 
+bazel temp folder: `$TEST_TMPDIR`
+
 MKL setting:
 ```
 export OMP_NUM_THREADS=8
