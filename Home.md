@@ -9,7 +9,7 @@ export KMP_BLOCKTIME=1
 export KMP_AFFINITY=granularity=fine,compact,1,0
 ```
 
-Douban pypi: `pip config set global.index-url http://pypi.douban.com/simple`
+Douban pypi: `pip config set global.index-url https://pypi.douban.com/simple`
 
 Load dynamic library:
 ```
