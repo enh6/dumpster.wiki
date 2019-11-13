@@ -32,3 +32,5 @@ Memory allocation profile using tcmalloc:
 LD_PRELOAD=./libtcmalloc.so HEAPPROFILE=profile program
 ./pprof --svg program profile.0001.heap profile.0002.heap ... > profile.svg
 ```
+
+redirect stdout and stderr: `&>` redirect stderr to stdout: `2>&1`
