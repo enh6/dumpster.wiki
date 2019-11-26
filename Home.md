@@ -21,6 +21,8 @@ CPU usage: `mpstat -P ALL 5 5`
 
 Numa control: `numactl --cpunodebind=0 --membind=0`
 
+taskset: `taskset -c 0-7`
+
 Perf:
 ```
 perf record --call-graph dwarf
