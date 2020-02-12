@@ -1,3 +1,5 @@
+patch a git diff: `patch -p1 < git.diff`
+
 No tmp space for pip install:  `TMPDIR=tmpdir pip install --cache-dir=tmpdir --build tmpdir tensorflow`
 
 bazel temp folder: `$TEST_TMPDIR`
