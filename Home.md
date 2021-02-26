@@ -1,3 +1,5 @@
+Vim line ending: `:set ff=unix` `:set ff=dos`
+
 Vim replace word: `:%s/foo/bar/g`
 
 patch a git diff: `patch -p1 < git.diff`
