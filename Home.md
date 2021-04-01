@@ -13,6 +13,14 @@ exit
 '''
 ```
 
+run javascript file as bash script:
+```
+/* &> /dev/null
+echo $0
+exit
+*/
+```
+
 Vim line ending: `:set ff=unix` `:set ff=dos`
 
 Vim replace word: `:%s/foo/bar/g`
