@@ -1,3 +1,18 @@
+run C/C++ file as bash script:
+```
+#if 0
+g++ $0
+exit
+#endif
+```
+
+run python file as bash script:
+```
+''''echo $0
+exit
+'''
+```
+
 Vim line ending: `:set ff=unix` `:set ff=dos`
 
 Vim replace word: `:%s/foo/bar/g`
