@@ -1,7 +1,3 @@
-motinor CPU frequency:
-```
-watch -n.1 "grep 'cpu MHz' /proc/cpuinfo | nl -v 0"
-```
 
 run C/C++ file as bash script:
 ```
@@ -71,7 +67,21 @@ LD_PRELOAD=./libtcmalloc.so HEAPPROFILE=profile program
 
 redirect stdout and stderr: `&>` redirect stderr to stdout: `2>&1`
 
-set performance governor
+motinor CPU frequency:
+```
+watch -n.1 "grep 'cpu MHz' /proc/cpuinfo | nl -v 0"
+```
+
+set performance governor:
 ```
 for i in `ls /sys/devices/system/cpu/cpu?/cpufreq/scaling_governor`; do echo "performance" > $i; done
+```
+or
+```
+cpupower frequency-set -g powersave
+```
+
+set CPU frequency:
+```
+cpupower -c 0-23 frequency-set --min 2.0GHz --max 2.0GHz
 ```
