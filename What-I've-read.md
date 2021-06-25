@@ -1,3 +1,4 @@
+- [A Survey of Transformers](https://arxiv.org/abs/2106.04554) (paper)
 - [An AnandTech Interview with Jim Keller](https://www.anandtech.com/show/16762/an-anandtech-interview-with-jim-keller-laziest-person-at-tesla) (interview)
 - [automemcpy](https://research.google/pubs/pub50338/) (paper)
 - [Computing Performance: On the Horizon - Brendan Gregg](http://www.brendangregg.com/Slides/LISA2021_ComputingPerformance.pdf) (talk)
