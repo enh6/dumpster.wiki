@@ -71,6 +71,7 @@ motinor CPU frequency:
 ```
 watch -n.1 "grep 'cpu MHz' /proc/cpuinfo | nl -v 0"
 ```
+or `turbostat`
 
 set performance governor:
 ```
