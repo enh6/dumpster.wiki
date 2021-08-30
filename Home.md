@@ -75,7 +75,7 @@ or `turbostat`
 
 set performance governor:
 ```
-for i in `ls /sys/devices/system/cpu/cpu?/cpufreq/scaling_governor`; do echo "performance" > $i; done
+for i in `ls /sys/devices/system/cpu/cpu*/cpufreq/scaling_governor`; do echo "performance" > $i; done
 ```
 or
 ```
