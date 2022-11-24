@@ -1,3 +1,27 @@
+## Indie Chinese blog/websites
+
+[卜卜口](https://mouto-org.magiconch.com/)
+
+[hsingko's blog](https://hsingko.github.io/)
+
+[jude's life](https://judes.me/)
+
+[Miracle Milk](https://blog.miraclemilk.me/)
+
+[Randy's Blog](https://lutaonan.com/)
+
+[Reimu's blog](https://blog.k8s.li/)
+
+[书写|记下人生痕迹](http://towriting.com/)
+
+[云游君的小站](https://www.yunyoujun.cn/)
+
+[叶星优酸乳](https://aaronnick.github.io/)
+
+[可可托海没有海](https://darmau.design/)
+
+[4G Spaces](http://blog.youxu.info/)
+
 ## UI/GFX
 
 ### project
