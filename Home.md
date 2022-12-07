@@ -86,3 +86,8 @@ set CPU frequency:
 ```
 cpupower -c 0-23 frequency-set --min 2.0GHz --max 2.0GHz
 ```
+
+copy file through jump server:
+```
+scp -J user@A,user@B user@C:/path
+```
