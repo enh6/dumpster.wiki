@@ -1,3 +1,4 @@
+- [通向AGI之路：大型语言模型（LLM）技术精要](https://zhuanlan.zhihu.com/p/597586623)
 - [A Survey of Transformers](https://arxiv.org/abs/2106.04554) (paper)
 - [An AnandTech Interview with Jim Keller](https://www.anandtech.com/show/16762/an-anandtech-interview-with-jim-keller-laziest-person-at-tesla) (interview)
 - [automemcpy](https://research.google/pubs/pub50338/) (paper)
