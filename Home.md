@@ -1,3 +1,14 @@
+run & stop multiple programs:
+```
+trap "kill 0" EXIT
+
+for ((i = 0; i<40; i++));
+do
+    numactl -C $i ./matmul &
+done
+
+wait
+```
 
 run C/C++ file as bash script:
 ```
