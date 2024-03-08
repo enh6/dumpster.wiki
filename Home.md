@@ -104,3 +104,7 @@ copy file through jump server:
 ```
 scp -J user@A,user@B user@C:/path
 ```
+
+Terminal move cursor to begin: `CTRL+A` and end: `CTRL+E`
+
+Terminal delete from cursor to begin: `CTRL+U`, to end: `CTRL+K`
