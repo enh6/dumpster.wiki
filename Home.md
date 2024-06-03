@@ -1,3 +1,8 @@
+access github repo by token
+```
+git remote set-url origin https://enh6:<TOKEN>@github.com/enh6/<REPO>.git
+```
+
 run & stop multiple programs:
 ```
 trap "kill 0" EXIT
