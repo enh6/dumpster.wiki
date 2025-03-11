@@ -44,6 +44,8 @@ Vim replace word: `:%s/foo/bar/g`
 
 Vim tab to space: `:set et|retab`
 
+Vim indent: `set ts=4 sw=4`
+
 patch a git diff: `patch -p1 < git.diff`
 
 No tmp space for pip install:  `TMPDIR=tmpdir pip install --cache-dir=tmpdir --build tmpdir tensorflow`
