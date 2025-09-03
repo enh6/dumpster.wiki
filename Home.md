@@ -44,7 +44,9 @@ Vim replace word: `:%s/foo/bar/g`
 
 Vim tab to space: `:set et|retab`
 
-Vim indent: `set ts=4 sw=4`
+Vim indent: `:set ts=4 sw=4`
+
+Vim paste: `:set paste` `:set nopaste`
 
 patch a git diff: `patch -p1 < git.diff`
 
